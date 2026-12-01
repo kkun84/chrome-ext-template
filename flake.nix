@@ -2,7 +2,7 @@
   description = "Chrome MV3 extension starter (WXT + Effect v4)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs =
